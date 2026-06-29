@@ -1,0 +1,10 @@
+# Keep data and binary assets byte-for-byte (no line-ending conversion)
+*.csv   -text
+*.ipynb -text
+*.png   binary
+*.pdf   binary
+
+# Normalize text sources to LF
+*.md    text eol=lf
+*.txt   text eol=lf
+LICENSE text eol=lf

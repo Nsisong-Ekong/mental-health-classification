@@ -1,0 +1,26 @@
+# Core data / ML
+pandas
+numpy
+scikit-learn
+imbalanced-learn
+
+# NLP preprocessing
+spacy
+nltk
+gensim
+wordcloud
+
+# Deep learning
+tensorflow
+torch
+transformers
+
+# Visualization
+matplotlib
+seaborn
+
+# Notebook
+jupyterlab
+ipykernel
+
+# After install, also run:  python -m spacy download en_core_web_sm

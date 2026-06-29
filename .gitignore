@@ -1,0 +1,46 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.Python
+build/
+dist/
+
+# Environments
+.venv/
+venv/
+env/
+.conda/
+*.env
+
+# Jupyter
+.jupyter/
+profile_default/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Model artifacts & caches (keep the repo lean)
+*.pt
+*.pth
+*.h5
+*.ckpt
+*.bin
+*.pkl
+*.joblib
+checkpoints/
+runs/
+wandb/
+~$*
+
+# spaCy / HF caches
+.cache/
+transformers_cache/
+
+# Dataset (downloaded from Kaggle, not redistributed — see data/README.md)
+data/Combined Data.csv
+*.zip
